@@ -1,0 +1,66 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Outfit:wght@100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Outfit;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'outfit', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.app {
+  width: 80%;
+  margin: auto;
+}
+
+/* Responsive adjustments for app container */
+@media (max-width: 1200px) {
+  .app {
+    width: 85%;
+  }
+}
+
+@media (max-width: 900px) {
+  .app {
+    width: 90%;
+  }
+}
+
+@media (max-width: 750px) {
+  .app {
+    width: 95%;
+  }
+}
+
+@media (max-width: 480px) {
+  .app {
+    width: 100%;
+  }
+}
+
+@media (max-width: 375px) {
+  body {
+    font-size: 14px;
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
